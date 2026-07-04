@@ -50,6 +50,6 @@ TV and Wear builds are available through the `:tv` and `:wear` Gradle modules.
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](https://www.apache.org/licenses/LICENSE-2.0).
 
 Podcast audio, artwork, titles, and creator trademarks belong to their respective owners.
