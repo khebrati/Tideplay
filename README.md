@@ -6,10 +6,12 @@ Tideplay is a Kotlin podcast app built with Jetpack Compose, Material 3, and a s
 
 ## Screenshots
 
-![Tideplay mobile screenshots](docs/screenshot-1.png)
-![Tideplay mobile screenshots](docs/screenshot-2.png)
-![Tideplay mobile screenshots](docs/screenshot-3.png)
-![Tideplay mobile screenshots](docs/screenshot-4.png)
+<p align="center">
+  <img src="docs/screenshot-1.png" alt="Tideplay mobile screenshot 1" width="23%">
+  <img src="docs/screenshot-2.png" alt="Tideplay mobile screenshot 2" width="23%">
+  <img src="docs/screenshot-3.png" alt="Tideplay mobile screenshot 3" width="23%">
+  <img src="docs/screenshot-4.png" alt="Tideplay mobile screenshot 4" width="23%">
+</p>
 
 ## Goals
 
